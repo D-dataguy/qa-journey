@@ -1,8 +1,6 @@
 # Saucedemo Bug Reports
 
-All three bugs were found with the practice account `problem_user` (password `secret_sauce`) on https://www.saucedemo.com. They were logged as Bug issues in Jira (space "QA Testing").
-
-> Each report must contain only what was actually observed. Reproduce each bug once more and confirm every detail before publishing.
+These reports document historical observations made with the public SauceDemo practice account `problem_user` on https://www.saucedemo.com. The repository does not include the original screenshots/video or a run date, so reproduce each issue and attach sanitized evidence before presenting it as a current defect.
 
 ---
 
@@ -11,7 +9,7 @@ All three bugs were found with the practice account `problem_user` (password `se
 - **Status:** New
 - **Severity:** Medium
 - **Priority:** Medium
-- **Environment:** Chrome [Chrome version], Windows 11, https://www.saucedemo.com
+- **Environment:** Windows 11; Chrome version not recorded; https://www.saucedemo.com
 - **Steps:**
   1. Open https://www.saucedemo.com
   2. Log in as `problem_user` with password `secret_sauce`.
@@ -20,7 +18,7 @@ All three bugs were found with the practice account `problem_user` (password `se
 - **Expected result:** all selected products are added to the cart.
 - **Actual result:** Sauce Labs Bolt T-Shirt, Sauce Labs Fleece Jacket and Test.allTheThings() T-Shirt (Red) are not added to the cart. Other products are added normally.
 - **Reproducibility:** 2 of 2 attempts
-- **Evidence:** *(screen recording of the failed clicks, plus a screenshot of the cart afterwards; add the file or link)*
+- **Evidence status:** Not included in this repository. Attach a short recording of the failed clicks and resulting cart state after re-verification.
 
 ---
 
@@ -29,7 +27,7 @@ All three bugs were found with the practice account `problem_user` (password `se
 - **Status:** New
 - **Severity:** Medium
 - **Priority:** Low
-- **Environment:** Chrome [Chrome version], Windows 11, https://www.saucedemo.com
+- **Environment:** Windows 11; Chrome version not recorded; https://www.saucedemo.com
 - **Steps:**
   1. Log in as `problem_user` with password `secret_sauce`.
   2. Look at the product images on the products page.
@@ -38,7 +36,7 @@ All three bugs were found with the practice account `problem_user` (password `se
 - **Expected result:** the image of each product matches the name of that product.
 - **Actual result:** the products page shows a dog image for every product. Each product's detail page shows the correct image.
 - **Reproducibility:** 2 of 2 attempts
-- **Evidence:** *(screenshot of the products page; screenshot of one detail page)*
+- **Evidence status:** Not included in this repository. Attach screenshots of the inventory and product-detail views after re-verification.
 
 ---
 
@@ -47,18 +45,18 @@ All three bugs were found with the practice account `problem_user` (password `se
 - **Status:** New
 - **Severity:** High (a customer cannot complete a purchase)
 - **Priority:** High
-- **Environment:** Chrome [Chrome version], Windows 11, https://www.saucedemo.com
+- **Environment:** Windows 11; Chrome version not recorded; https://www.saucedemo.com
 - **Steps:**
   1. Log in as `problem_user` with password `secret_sauce`.
   2. Click Add to cart on any product.
   3. Click the cart icon at the top right.
   4. Click Checkout.
-  5. Type `Destiny` in the First name field. *(use the value you actually typed)*
-  6. Click the Last name field and type `Test`. *(use the value you actually typed)*
+  5. Type a distinct value in the First name field.
+  6. Click the Last name field and type a different distinct value.
 - **Expected result:** First name keeps what was typed, and Last name shows what was typed. The user can continue to the next step.
-- **Actual result:** while typing in the Last name field, the First name text disappears and each letter typed appears in the First name field, replacing the previous letter. *(confirm whether the Last name field stays empty)*
+- **Actual result:** the historical note reports that typing in the Last name field changed the First name value. Confirm the exact field values during re-verification.
 - **Reproducibility:** 2 of 2 attempts
-- **Evidence:** *(screen recording of the typing, about 15 seconds; a video cannot play in a Markdown file, so upload it to Google Drive and paste the link)*
+- **Evidence status:** Not included in this repository. Attach a short recording showing both field values after re-verification.
 
 ---
 

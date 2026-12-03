@@ -2,6 +2,8 @@
 
 A test log is the scoreboard of every check that was run, pass or fail. A bug report is written only when a check fails, and the Bug ID column points to it.
 
+> Record status: historical notes; the original execution date, browser build, and screenshot/video evidence were not retained in this repository. Re-run these scenarios before treating the results as current or presenting the associated behavior as an active defect.
+
 | Test ID | What was checked | Result | Bug ID | Jira ID |
 |---|---|---|---|---|
 | LG-001 | Login as `problem_user` with a valid password | Pass | None | None |
